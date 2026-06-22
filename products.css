@@ -4,6 +4,58 @@
   padding-top: 48px;
 }
 
+.official-store-block {
+  margin: 26px 0 52px;
+  padding: 34px;
+  border: 1px solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 8px 8px 0 var(--lime);
+}
+
+.official-store-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 28px;
+  margin-bottom: 22px;
+}
+
+.official-store-head h3 { margin-top: 7px; font-size: 30px; letter-spacing: -.04em; }
+.official-store-head p { max-width: 390px; margin: 0; color: var(--muted); }
+.store-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+
+.store-card {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 11px;
+  align-items: center;
+  min-height: 84px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform .2s, border-color .2s;
+}
+
+.store-card:hover { transform: translateY(-2px); border-color: var(--ink); }
+.store-badge { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; color: white; font: 800 12px var(--serif); }
+.store-badge.apple { background: var(--ink); }
+.store-badge.play { background: #258463; }
+.store-card b,.store-card small,.store-card i { display: block; }
+.store-card b { font: 700 14px var(--serif); }
+.store-card small { color: var(--muted); font-size: 11px; }
+.store-card i { grid-column: 2; color: #258463; font-size: 11px; font-style: normal; font-weight: 800; }
+
+@media (max-width: 920px) { .store-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) {
+  .official-store-head { display: block; }
+  .official-store-head p { margin-top: 10px; }
+  .official-store-block { padding: 22px; }
+  .store-grid { grid-template-columns: 1fr; }
+}
+
 .live-products-head {
   display: flex;
   justify-content: space-between;
