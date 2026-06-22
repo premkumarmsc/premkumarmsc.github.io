@@ -105,3 +105,62 @@
   .product-links > .unverified { grid-template-columns: 38px 1fr 18px; padding: 10px; }
   .product-icon { width: 36px; height: 36px; }
 }
+
+.project-archive {
+  margin-top: 80px;
+  padding: 42px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--ink);
+  color: white;
+}
+
+.archive-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.archive-head .eyebrow { color: var(--lime); }
+.archive-head h3 { margin-top: 8px; font-size: 34px; letter-spacing: -.04em; }
+.archive-head p { max-width: 480px; margin: 0; color: #aeb9b4; }
+
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.archive-grid > a,
+.archive-grid > span {
+  min-height: 66px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 6px;
+  color: white;
+  font: 700 14px var(--serif);
+  text-decoration: none;
+}
+
+.archive-grid > a { background: rgba(200,241,90,.09); border-color: rgba(200,241,90,.35); }
+.archive-grid > a:hover { background: var(--lime); color: var(--ink); }
+.archive-grid > span { opacity: .58; }
+.archive-grid small { display: block; margin-top: 5px; color: #aeb9b4; font: 400 11px var(--sans); }
+.archive-grid > a:hover small { color: var(--ink); }
+
+@media (max-width: 960px) {
+  .archive-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .archive-head { display: block; }
+  .archive-head p { margin-top: 12px; }
+  .archive-grid { grid-template-columns: repeat(2, 1fr); }
+  .project-archive { padding: 28px; }
+}
+
+@media (max-width: 440px) {
+  .archive-grid { grid-template-columns: 1fr; }
+}
